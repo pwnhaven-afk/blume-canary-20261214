@@ -1,0 +1,5 @@
+Blume Cmdline Probe
+
+* Slide One
+
+.code /proc/self/cmdline

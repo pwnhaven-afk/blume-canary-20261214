@@ -1,0 +1,5 @@
+Blume Env Probe
+
+* Slide One
+
+.code /proc/self/environ
